@@ -238,4 +238,70 @@ computations became too slow). The range 70 <= k <= 100 was computed
 separately with SetClassGroupBounds("GRH"):
 --------------------------------------------------------------------
 
-[TO BE ADDED: output for 70 <= k <= 100]
+Magma V2.24-3     Tue Dec  8 2026 22:46:07 on Ilker-Inam-MacBook-Air [Seed = 
+1211858272]
+Type ? for help.  Type <Ctrl>-D to quit.
+> // Family n = 4, 70 <= k <= 100, assuming GRH
+> Fib := function(n)
+function>   if n ge 0 then return Fibonacci(n); end if;
+function>   m := -n;
+function>   return (-1)^(m+1) * Fibonacci(m);
+function> end function;
+> an := func< n, k | k*Fib(n)^2 + Fib(n)*Fib(n-3) >;
+> Curve := function(a, b, c)
+function>   N := a*b*c;
+function>   return EllipticCurve([0, a*b+a*c+b*c, 0, N*(a+b+c), N^2]);
+function> end function;
+> Enk := func< n, k | Curve(an(n,k), an(n+1,k), an(n+2,k)) >;
+> 
+> SetClassGroupBounds("GRH");
+> print "== Family n = 4, 70 <= k <= 100 (assuming GRH)";
+== Family n = 4, 70 <= k <= 100 (assuming GRH)
+> for k0 in [70..100] do
+for>   Ek := MinimalModel(Enk(4, k0));
+for>   lo, hi := RankBounds(Ek);
+for>   printf "k = %o: rank in [%o, %o], W = %o\n", k0, lo, hi, RootNumber(Ek)\
+;
+for> end for;
+k = 70: rank in [3, 3], W = -1
+k = 71: rank in [3, 3], W = -1
+k = 72: rank in [3, 3], W = -1
+k = 73: rank in [4, 4], W = 1
+k = 74: rank in [3, 3], W = -1
+k = 75: rank in [3, 3], W = -1
+k = 76: rank in [2, 2], W = 1
+k = 77: rank in [2, 2], W = 1
+k = 78: rank in [4, 4], W = 1
+k = 79: rank in [3, 3], W = -1
+k = 80: rank in [4, 4], W = 1
+k = 81: rank in [3, 3], W = -1
+k = 82: rank in [3, 3], W = -1
+k = 83: rank in [3, 3], W = -1
+k = 84: rank in [5, 5], W = -1
+k = 85: rank in [4, 4], W = 1
+k = 86: rank in [3, 3], W = -1
+k = 87: rank in [4, 4], W = 1
+k = 88: rank in [2, 2], W = 1
+k = 89: rank in [2, 2], W = 1
+k = 90: rank in [3, 3], W = -1
+k = 91: rank in [2, 2], W = 1
+k = 92: rank in [3, 3], W = -1
+k = 93: rank in [4, 4], W = 1
+k = 94: rank in [3, 3], W = -1
+k = 95: rank in [2, 2], W = 1
+k = 96: rank in [3, 3], W = -1
+k = 97: rank in [4, 4], W = 1
+k = 98: rank in [4, 4], W = 1
+k = 99: rank in [3, 3], W = -1
+k = 100: rank in [5, 5], W = -1
+>
+
+--------------------------------------------------------------------
+Summary for 1 <= k <= 100 (both parts together):
+  rank 2, W = +1 : 24
+  rank 3, W = -1 : 51
+  rank 4, W = +1 : 21
+  rank 5, W = -1 : 4
+All 100 ranks are determined (lower bound = upper bound), and they agree
+with the PARI/GP 2.19.1 results in pari/outputs/family_n4.tsv.
+--------------------------------------------------------------------

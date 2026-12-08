@@ -1,6 +1,6 @@
 Magma output obtained by the authors for the computations in theorem_1_3.m
 (copied verbatim from the Magma sessions, grouped by section of the script).
-Magma version: <V2.24-3>
+Magma version: V2.24-3
 
 ---------- Quadruple and points over Q(t) ----------
 P, R, Q lie on E over Q(t)

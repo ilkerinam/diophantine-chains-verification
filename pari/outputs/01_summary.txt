@@ -1,0 +1,4 @@
+PARI/GP (2, 19, 1)
+Table 1 (180 curves): mismatches with paper = [], unresolved = []
+Family n=4 (k<=100): mismatches with paper = [], unresolved = [], parity violations = []
+Distribution (rank, W): count = [((2, 1), 24), ((3, -1), 51), ((4, 1), 21), ((5, -1), 4)]   [paper: (2,+1):24, (3,-1):51, (4,+1):21, (5,-1):4]

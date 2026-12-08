@@ -1,0 +1,36 @@
+== Diophantine triple and relation 40a+24b-15c = 0
+ab+1 = (15k+4)^2: 1
+ac+1 = (24k+7)^2: 1
+bc+1 = (40k+9)^2: 1
+40a+24b-15c = 0:  1
+
+== The points R1, R2, R3 over Q(k)
+R1, R2, R3 on the curve: [1, 1, 1]
+R1+R2 = Tc: 1
+R1-R3 = Tb: 1
+R2+R3 = Ta: 1
+
+== Model and factorizations of e_i - e_j
+e1-e2 = [4*k + 1, 1; 8*k + 1, 1]
+e2-e3 = [3*k + 1, 1; 39*k + 11, 1]
+e3-e1 = [5*k + 1, 1; 55*k + 13, 1]
+Legendre parameter lambda = (1375*k^2 + 600*k + 65)/(1024*k^2 + 384*k + 32)   (non-constant)
+
+== Specialization k0 = 13 (proof of Theorem 1.1)
+Gusic-Tadic criterion holds: 1
+det height matrix of P, R: 8.761005334607874384440844230301270372707
+torsion: [2, 2]   rank bounds: [2, 2]
+
+== Why k0 = 13: rank-2 values k0 < 13 fail the criterion
+k0 = 1: criterion holds = 0,  4k0+1 = 5
+k0 = 2: criterion holds = 0,  4k0+1 = 9
+k0 = 6: criterion holds = 0,  4k0+1 = 25
+k0 = 12: criterion holds = 0,  4k0+1 = 49
+
+== Remark 5.1
+k0 = 23: criterion = 1, rank bounds = [2, 2]
+k0 = 26: criterion = 1, rank bounds = [2, 2]
+k0 = 34: criterion = 1, rank bounds = [2, 2]
+k0 = 41: criterion = 1, rank bounds = [2, 2]
+k0 = 43: criterion = 1, rank bounds = [2, 2]
+k0 = 58: criterion = 1, rank bounds = [2, 2]

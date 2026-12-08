@@ -1,0 +1,7 @@
+R on E_4: 1
+root number W(E_4) = 1
+rank bounds: [2, 2]
+det height matrix of P, R:      6.354780900437533345617347544356048649163
+regulator of a saturated basis: 6.354780900437533345617347544356048649163
+  -> equal: P and R generate E_4(Q) modulo torsion
+Dujella's formula at m = 4: x = -1/140,  gives a rational point: 0
